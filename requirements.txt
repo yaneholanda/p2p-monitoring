@@ -1,0 +1,6 @@
+aiohttp
+kademlia
+google-cloud-pubsub
+google-cloud-monitoring
+google-cloud-bigtable
+apache-beam[gcp]
